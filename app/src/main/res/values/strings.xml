@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">شظايا</string>
+
+    <string name="home_title">شظايا</string>
+    <string name="home_subtitle">مدير الوسائط الخاص بك — بدون إعلانات وبدون تتبع</string>
+    <string name="active_downloads">تنزيلات نشطة: %1$d</string>
+    <string name="no_active_downloads">لا توجد تنزيلات نشطة</string>
+
+    <string name="analyze_url_hint">الصق الرابط هنا…</string>
+    <string name="analyze_button">تحليل الرابط</string>
+    <string name="analyzing">جارٍ التحليل…</string>
+    <string name="analysis_failed">فشل تحليل الرابط</string>
+    <string name="open_private_browser">افتح المتصفح الخاص للكشف عن التدفقات</string>
+
+    <string name="browser">متصفح خاص</string>
+    <string name="torrent">تورنت</string>
+    <string name="vault">الخزنة</string>
+    <string name="queue">قائمة الانتظار</string>
+    <string name="history">السجل</string>
+    <string name="settings">الإعدادات</string>
+    <string name="about">حول التطبيق</string>
+    <string name="cookies">الكوكيز</string>
+
+    <string name="best_quality">الأفضل</string>
+    <string name="audio_only">صوت فقط</string>
+    <string name="subtitles">الترجمة</string>
+    <string name="start_download">بدء التنزيل</string>
+    <string name="share">مشاركة</string>
+    <string name="copy_link">نسخ الرابط</string>
+    <string name="copied">تم النسخ</string>
+
+    <string name="video">فيديو</string>
+    <string name="audio">صوت</string>
+    <string name="image">صورة</string>
+    <string name="document">مستند</string>
+    <string name="other">أخرى</string>
+    <string name="filter_all">الكل</string>
+
+    <string name="status_running">جارٍ التنزيل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_pending">في الانتظار</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_failed">فشل</string>
+    <string name="status_cancelled">ملغى</string>
+
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="delete">حذف</string>
+    <string name="play">تشغيل</string>
+    <string name="move_to_vault">نقل إلى الخزنة</string>
+    <string name="show_in_folder">عرض في المجلد</string>
+    <string name="search">بحث</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="confirm_delete">هل تريد الحذف نهائياً؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+
+    <string name="speed">السرعة: %1$s</string>
+    <string name="remaining_time">المتبقي: %1$s</string>
+    <string name="size_progress">%1$s / %2$s</string>
+
+    <string name="theme">المظهر</string>
+    <string name="theme_dark">داكن AMOLED</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="language">اللغة</string>
+    <string name="download_folder">مجلد التنزيل الافتراضي</string>
+    <string name="default_quality">جودة التنزيل الافتراضية</string>
+    <string name="import_cookies">استيراد cookies.txt</string>
+    <string name="clear_cookies">مسح الكوكيز</string>
+    <string name="cookies_imported">تم استيراد الكوكيز</string>
+    <string name="cookies_cleared">تم مسح الكوكيز</string>
+    <string name="clear_cache">مسح الكاش</string>
+    <string name="cache_cleared">تم مسح الكاش</string>
+    <string name="version">الإصدار</string>
+    <string name="license">الترخيص: GPL-3.0</string>
+    <string name="source_code">رابط المصدر</string>
+    <string name="privacy_note">لا إعلانات، لا تتبع، لا تحليلات. جميع العمليات تتم على جهازك.</string>
+
+    <string name="pin_create">إنشاء رقم سري</string>
+    <string name="pin_confirm">تأكيد الرقم السري</string>
+    <string name="pin_enter">أدخل الرقم السري</string>
+    <string name="pin_mismatch">الرقمان غير متطابقين</string>
+    <string name="pin_wrong">الرقم السري خاطئ</string>
+    <string name="unlock">فتح</string>
+    <string name="biometric_title">فتح الخزنة</string>
+    <string name="biometric_subtitle">استخدم بصمتك لفتح الخزنة</string>
+    <string name="vault_locked">الخزنة مقفلة</string>
+    <string name="vault_empty">الخزنة فارغة</string>
+    <string name="export">تصدير</string>
+    <string name="exported">تم التصدير إلى التنزيلات</string>
+
+    <string name="close_browser">إغلاق المتصفح</string>
+    <string name="clear_session">مسح الجلسة</string>
+    <string name="detected_streams">التدفقات المكتشفة</string>
+    <string name="no_streams">لم يُكتشف أي تدفق بعد…</string>
+
+    <string name="torrent_hint">الصق رابط المغناطيس (magnet) هنا…</string>
+    <string name="add_torrent">إضافة تورنت</string>
+    <string name="torrent_completed">اكتمل التورنت</string>
+    <string name="torrent_stopped">تم إيقاف التورنت</string>
+
+    <string name="playback_speed">سرعة التشغيل</string>
+    <string name="subtitles_off">بدون ترجمة</string>
+    <string name="next">التالي</string>
+    <string name="previous">السابق</string>
+
+    <string name="permission_needed">صلاحية مطلوبة</string>
+    <string name="permission_rationale">يحتاج التطبيق هذه الصلاحية لحفظ الملفات على جهازك</string>
+    <string name="grant">منح</string>
+
+    <string name="error_generic">حدث خطأ ما</string>
+    <string name="error_no_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="url_invalid">الرابط غير صالح</string>
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+    <string name="unknown">غير معروف</string>
+    <string name="downloading">جارٍ التنزيل…</string>
+    <string name="done">اكتمل</string>
+    <string name="size_unknown">حجم غير معروف</string>
+    <string name="file_saved">تم حفظ الملف</string>
+    <string name="notification_channel_downloads">التنزيلات</string>
+    <string name="notification_channel_playback">التشغيل</string>
+</resources>
