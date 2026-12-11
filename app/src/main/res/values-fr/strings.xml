@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Shazaya</string>
+
+    <string name="home_title">Shazaya</string>
+    <string name="home_subtitle">Votre gestionnaire de médias — sans pub, sans traçage</string>
+    <string name="active_downloads">Téléchargements actifs : %1$d</string>
+    <string name="no_active_downloads">Aucun téléchargement actif</string>
+
+    <string name="analyze_url_hint">Collez un lien ici…</string>
+    <string name="analyze_button">Analyser le lien</string>
+    <string name="analyzing">Analyse en cours…</string>
+    <string name="analysis_failed">Échec de l\'analyse du lien</string>
+    <string name="open_private_browser">Ouvrir le navigateur privé pour détecter les flux</string>
+
+    <string name="browser">Navigateur privé</string>
+    <string name="torrent">Torrent</string>
+    <string name="vault">Coffre-fort</string>
+    <string name="queue">File d\'attente</string>
+    <string name="history">Historique</string>
+    <string name="settings">Paramètres</string>
+    <string name="about">À propos</string>
+    <string name="cookies">Cookies</string>
+
+    <string name="best_quality">Meilleure</string>
+    <string name="audio_only">Audio seul</string>
+    <string name="subtitles">Sous-titres</string>
+    <string name="start_download">Commencer le téléchargement</string>
+    <string name="share">Partager</string>
+    <string name="copy_link">Copier le lien</string>
+    <string name="copied">Copié</string>
+
+    <string name="video">Vidéo</string>
+    <string name="audio">Audio</string>
+    <string name="image">Image</string>
+    <string name="document">Document</string>
+    <string name="other">Autre</string>
+    <string name="filter_all">Tout</string>
+
+    <string name="status_running">Téléchargement</string>
+    <string name="status_paused">En pause</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_completed">Terminé</string>
+    <string name="status_failed">Échoué</string>
+    <string name="status_cancelled">Annulé</string>
+
+    <string name="pause">Pause</string>
+    <string name="resume">Reprendre</string>
+    <string name="cancel">Annuler</string>
+    <string name="retry">Réessayer</string>
+    <string name="delete">Supprimer</string>
+    <string name="play">Lire</string>
+    <string name="move_to_vault">Déplacer vers le coffre-fort</string>
+    <string name="show_in_folder">Afficher dans le dossier</string>
+    <string name="search">Rechercher</string>
+    <string name="clear_history">Effacer l\'historique</string>
+    <string name="confirm_delete">Supprimer définitivement ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+
+    <string name="speed">Vitesse : %1$s</string>
+    <string name="remaining_time">Restant : %1$s</string>
+    <string name="size_progress">%1$s / %2$s</string>
+
+    <string name="theme">Apparence</string>
+    <string name="theme_dark">Sombre AMOLED</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_system">Selon le système</string>
+    <string name="language">Langue</string>
+    <string name="download_folder">Dossier de téléchargement par défaut</string>
+    <string name="default_quality">Qualité de téléchargement par défaut</string>
+    <string name="import_cookies">Importer cookies.txt</string>
+    <string name="clear_cookies">Effacer les cookies</string>
+    <string name="cookies_imported">Cookies importés</string>
+    <string name="cookies_cleared">Cookies effacés</string>
+    <string name="clear_cache">Vider le cache</string>
+    <string name="cache_cleared">Cache vidé</string>
+    <string name="version">Version</string>
+    <string name="license">Licence : GPL-3.0</string>
+    <string name="source_code">Code source</string>
+    <string name="privacy_note">Sans pub, sans traçage, sans analyse. Tout s\'exécute sur votre appareil.</string>
+
+    <string name="pin_create">Créer un code PIN</string>
+    <string name="pin_confirm">Confirmer le code PIN</string>
+    <string name="pin_enter">Entrer le code PIN</string>
+    <string name="pin_mismatch">Les codes ne correspondent pas</string>
+    <string name="pin_wrong">Code PIN incorrect</string>
+    <string name="unlock">Déverrouiller</string>
+    <string name="biometric_title">Déverrouiller le coffre-fort</string>
+    <string name="biometric_subtitle">Utilisez votre empreinte pour déverrouiller</string>
+    <string name="vault_locked">Coffre-fort verrouillé</string>
+    <string name="vault_empty">Le coffre-fort est vide</string>
+    <string name="export">Exporter</string>
+    <string name="exported">Exporté vers Téléchargements</string>
+
+    <string name="close_browser">Fermer le navigateur</string>
+    <string name="clear_session">Effacer la session</string>
+    <string name="detected_streams">Flux détectés</string>
+    <string name="no_streams">Aucun flux détecté pour le moment…</string>
+
+    <string name="torrent_hint">Collez un lien magnet ici…</string>
+    <string name="add_torrent">Ajouter un torrent</string>
+    <string name="torrent_completed">Torrent terminé</string>
+    <string name="torrent_stopped">Torrent arrêté</string>
+
+    <string name="playback_speed">Vitesse de lecture</string>
+    <string name="subtitles_off">Sans sous-titres</string>
+    <string name="next">Suivant</string>
+    <string name="previous">Précédent</string>
+
+    <string name="permission_needed">Permission requise</string>
+    <string name="permission_rationale">L\'application a besoin de cette permission pour enregistrer des fichiers</string>
+    <string name="grant">Accorder</string>
+
+    <string name="error_generic">Une erreur est survenue</string>
+    <string name="error_no_connection">Pas de connexion Internet</string>
+    <string name="url_invalid">URL invalide</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="yesterday">Hier</string>
+    <string name="unknown">Inconnu</string>
+    <string name="downloading">Téléchargement…</string>
+    <string name="done">Terminé</string>
+    <string name="size_unknown">Taille inconnue</string>
+    <string name="file_saved">Fichier enregistré</string>
+    <string name="notification_channel_downloads">Téléchargements</string>
+    <string name="notification_channel_playback">Lecture</string>
+</resources>

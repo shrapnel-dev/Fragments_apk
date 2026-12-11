@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Shazaya</string>
+
+    <string name="home_title">Shazaya</string>
+    <string name="home_subtitle">Medya yöneticiniz — reklam yok, takip yok</string>
+    <string name="active_downloads">Aktif indirmeler: %1$d</string>
+    <string name="no_active_downloads">Aktif indirme yok</string>
+
+    <string name="analyze_url_hint">Buraya bir bağlantı yapıştırın…</string>
+    <string name="analyze_button">Bağlantıyı analiz et</string>
+    <string name="analyzing">Analiz ediliyor…</string>
+    <string name="analysis_failed">Bağlantı analiz edilemedi</string>
+    <string name="open_private_browser">Akışları tespit etmek için gizli tarayıcıyı açın</string>
+
+    <string name="browser">Gizli tarayıcı</string>
+    <string name="torrent">Torrent</string>
+    <string name="vault">Kasa</string>
+    <string name="queue">Kuyruk</string>
+    <string name="history">Geçmiş</string>
+    <string name="settings">Ayarlar</string>
+    <string name="about">Hakkında</string>
+    <string name="cookies">Çerezler</string>
+
+    <string name="best_quality">En iyi</string>
+    <string name="audio_only">Sadece ses</string>
+    <string name="subtitles">Altyazılar</string>
+    <string name="start_download">İndirmeyi başlat</string>
+    <string name="share">Paylaş</string>
+    <string name="copy_link">Bağlantıyı kopyala</string>
+    <string name="copied">Kopyalandı</string>
+
+    <string name="video">Video</string>
+    <string name="audio">Ses</string>
+    <string name="image">Görsel</string>
+    <string name="document">Belge</string>
+    <string name="other">Diğer</string>
+    <string name="filter_all">Tümü</string>
+
+    <string name="status_running">İndiriliyor</string>
+    <string name="status_paused">Duraklatıldı</string>
+    <string name="status_pending">Bekliyor</string>
+    <string name="status_completed">Tamamlandı</string>
+    <string name="status_failed">Başarısız</string>
+    <string name="status_cancelled">İptal edildi</string>
+
+    <string name="pause">Duraklat</string>
+    <string name="resume">Devam et</string>
+    <string name="cancel">İptal</string>
+    <string name="retry">Yeniden dene</string>
+    <string name="delete">Sil</string>
+    <string name="play">Oynat</string>
+    <string name="move_to_vault">Kasaya taşı</string>
+    <string name="show_in_folder">Klasörde göster</string>
+    <string name="search">Ara</string>
+    <string name="clear_history">Geçmişi temizle</string>
+    <string name="confirm_delete">Kalıcı olarak silinsin mi?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+
+    <string name="speed">Hız: %1$s</string>
+    <string name="remaining_time">Kalan: %1$s</string>
+    <string name="size_progress">%1$s / %2$s</string>
+
+    <string name="theme">Görünüm</string>
+    <string name="theme_dark">Koyu AMOLED</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_system">Sisteme göre</string>
+    <string name="language">Dil</string>
+    <string name="download_folder">Varsayılan indirme klasörü</string>
+    <string name="default_quality">Varsayılan indirme kalitesi</string>
+    <string name="import_cookies">cookies.txt içe aktar</string>
+    <string name="clear_cookies">Çerezleri temizle</string>
+    <string name="cookies_imported">Çerezler içe aktarıldı</string>
+    <string name="cookies_cleared">Çerezler temizlendi</string>
+    <string name="clear_cache">Önbelleği temizle</string>
+    <string name="cache_cleared">Önbellek temizlendi</string>
+    <string name="version">Sürüm</string>
+    <string name="license">Lisans: GPL-3.0</string>
+    <string name="source_code">Kaynak kodu</string>
+    <string name="privacy_note">Reklam yok, takip yok, analitik yok. Her şey cihazınızda çalışır.</string>
+
+    <string name="pin_create">PIN oluştur</string>
+    <string name="pin_confirm">PIN\'i onayla</string>
+    <string name="pin_enter">PIN girin</string>
+    <string name="pin_mismatch">PIN kodları eşleşmiyor</string>
+    <string name="pin_wrong">PIN hatalı</string>
+    <string name="unlock">Kilidi aç</string>
+    <string name="biometric_title">Kasayı aç</string>
+    <string name="biometric_subtitle">Kasayı açmak için parmak izinizi kullanın</string>
+    <string name="vault_locked">Kasa kilitli</string>
+    <string name="vault_empty">Kasa boş</string>
+    <string name="export">Dışa aktar</string>
+    <string name="exported">İndirilenler\'e aktarıldı</string>
+
+    <string name="close_browser">Tarayıcıyı kapat</string>
+    <string name="clear_session">Oturumu temizle</string>
+    <string name="detected_streams">Tespit edilen akışlar</string>
+    <string name="no_streams">Henüz akış tespit edilmedi…</string>
+
+    <string name="torrent_hint">Buraya bir magnet bağlantısı yapıştırın…</string>
+    <string name="add_torrent">Torrent ekle</string>
+    <string name="torrent_completed">Torrent tamamlandı</string>
+    <string name="torrent_stopped">Torrent durduruldu</string>
+
+    <string name="playback_speed">Oynatma hızı</string>
+    <string name="subtitles_off">Altyazı yok</string>
+    <string name="next">Sonraki</string>
+    <string name="previous">Önceki</string>
+
+    <string name="permission_needed">İzin gerekli</string>
+    <string name="permission_rationale">Uygulamanın dosya kaydedebilmesi için bu izne ihtiyacı var</string>
+    <string name="grant">İzin ver</string>
+
+    <string name="error_generic">Bir hata oluştu</string>
+    <string name="error_no_connection">İnternet bağlantısı yok</string>
+    <string name="url_invalid">Geçersiz URL</string>
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+    <string name="unknown">Bilinmiyor</string>
+    <string name="downloading">İndiriliyor…</string>
+    <string name="done">Tamamlandı</string>
+    <string name="size_unknown">Bilinmeyen boyut</string>
+    <string name="file_saved">Dosya kaydedildi</string>
+    <string name="notification_channel_downloads">İndirmeler</string>
+    <string name="notification_channel_playback">Oynatma</string>
+</resources>
